@@ -51,6 +51,8 @@ Object oSelectJugador is a cWebView
             Set piWidth to 600
         End_Object 
 
+//Select 1
+
         Object ojugadorApellido is a cWebColumn
             Entry_Item jugador.Apellido
             Set peAlign to alignLeft

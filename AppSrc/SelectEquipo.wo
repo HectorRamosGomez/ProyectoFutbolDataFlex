@@ -63,6 +63,9 @@ Object oSelectEquipo is a cWebView
             Set piWidth to 100
         End_Object 
 
+//select
+
+
         Object oequipoNombre is a cWebColumn
             Entry_Item equipo.Nombre
             Set psCaption to "equipo.Nombre"
